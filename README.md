@@ -1,5 +1,11 @@
 # 🚌 NBUS Telegram Bot Automator
 
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev/)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?logo=telegram&logoColor=white)](https://telegram.org/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
+
+
 Un microservicio en Python diseñado para automatizar la reserva y compra dinámica de billetes de autobús mediante web scraping asíncrono y la API de Telegram.
 
 ## 🎯 Problema que resuelve
